@@ -1,0 +1,19 @@
+# Environment & secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local DB / cache
+*.db
+*.sqlite
+*.sqlite3
+.chroma/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
