@@ -17,13 +17,16 @@
   - `app/`：文档解析、切片、检索、问答与降级代码 *(冲刺块 2 补齐)*
 
 ## 3. 5 分钟本地启动
-> 待冲刺块 2 完成后补齐一键启动命令与环境变量说明。
 
 ```bash
 pip install -r requirements.txt
-cp .env.example .env
-# 填入你的 LLM API Key 后启动
+# 复制 .env.example 为 .env 并填入你的 DeepSeek API Key
+python -m uvicorn app.main:app --reload
 ```
+
+启动后打开：
+- 极简演示页：http://127.0.0.1:8000/ （点“导入 `data/raw/` 全部 JD”即可开始提问）
+- 接口调试页：http://127.0.0.1:8000/docs
 
 ## 4. 评测结果与已知局限
 - 当前语料：`20` 条真实公开实习 JD（实习僧 3 + 智联招聘 11 + BOSS直聘 6，已剔除黑名单与教培机构）。
