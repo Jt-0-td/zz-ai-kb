@@ -23,8 +23,9 @@ class AskRequest(BaseModel):
 
 
 class IngestRequest(BaseModel):
-    chunk_size: int = Field(400, ge=100, le=2000)
+    chunk_size: int = Field(500, ge=100, le=2000)
     overlap: int = Field(50, ge=0, le=400)
+    mode: str = Field("section", pattern="^(fixed|section)$")
 
 
 @app.on_event("startup")
@@ -61,6 +62,7 @@ def ingest_raw_dir(req: Optional[IngestRequest] = None) -> dict:
             source_file=fp.name,
             chunk_size=params.chunk_size,
             overlap=params.overlap,
+            mode=params.mode,
         )
         upsert_document(fp.name, len(text), chunks)
         total_chunks += len(chunks)

@@ -2,8 +2,9 @@
 
 import re
 import sqlite3
+from contextlib import contextmanager
 from pathlib import Path
-from typing import List, Dict
+from typing import Iterator, List, Dict
 
 DEFAULT_DB_PATH = Path(__file__).resolve().parent.parent / "data" / "kb.db"
 
@@ -32,11 +33,17 @@ def tokenize_for_fts(text: str) -> str:
     return " ".join(tokens)
 
 
-def get_conn(db_path: Path = DEFAULT_DB_PATH) -> sqlite3.Connection:
+@contextmanager
+def get_conn(db_path: Path = DEFAULT_DB_PATH) -> Iterator[sqlite3.Connection]:
     db_path.parent.mkdir(parents=True, exist_ok=True)
     conn = sqlite3.connect(str(db_path))
     conn.row_factory = sqlite3.Row
-    return conn
+    try:
+        with conn:
+            yield conn
+    finally:
+        # Windows 下 with sqlite3.connect() 只提交事务不关闭句柄，必须显式 close()
+        conn.close()
 
 
 def init_db(db_path: Path = DEFAULT_DB_PATH) -> None:

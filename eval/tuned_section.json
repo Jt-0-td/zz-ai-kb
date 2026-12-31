@@ -1,0 +1,236 @@
+{
+  "summary": {
+    "mode": "section",
+    "chunk_size": 500,
+    "overlap": 50,
+    "top_k": 4,
+    "total_chunks": 57,
+    "truncated_chunks": 0,
+    "retrieval_hit_rate": "11/11 (100%)",
+    "answer_kw_rate": "11/11 (100%)",
+    "refusal_rate": "4/4 (100%)"
+  },
+  "details": [
+    {
+      "id": "q01",
+      "type": "in_scope",
+      "question": "哪些郑州实习岗明确提到 RAG 或向量数据库？",
+      "retrieved_files": [
+        "15_新开普_AI应用开发智能体实习生.md",
+        "15_新开普_AI应用开发智能体实习生.md",
+        "01_埃文九章_AI工程师初级.md",
+        "01_埃文九章_AI工程师初级.md"
+      ],
+      "retrieval_hit": true,
+      "answer_ok": true,
+      "degraded": false,
+      "answer_preview": "郑州实习岗中，明确提到 RAG 或向量数据库的岗位有：  1. **新开普电子股份有限公司 — AI应用开发实习生/智能体开发实习生**：方向标签包含 RAG，任职要求中提到“对向量数据库有了解者优先”，加分项提到知识库问答、智能体系统等项"
+    },
+    {
+      "id": "q02",
+      "type": "in_scope",
+      "question": "超聚变数据交付实习生的薪资是多少？",
+      "retrieved_files": [
+        "20_超聚变_数据交付实习生.md",
+        "20_超聚变_数据交付实习生.md",
+        "19_卫宁健康_实施工程师技术专家方向.md",
+        "05_点酷网络_软件算法开发工程师实习生.md"
+      ],
+      "retrieval_hit": true,
+      "answer_ok": true,
+      "degraded": false,
+      "answer_preview": "超聚变数据交付实习生的薪资为 180-230元/天。[来源：20_超聚变_数据交付实习生.md | 20_超聚变_数据交付实习生.md#c0]  原文依据：“薪资：180-230元/天”"
+    },
+    {
+      "id": "q03",
+      "type": "in_scope",
+      "question": "新开普 AI 应用开发实习生要求会哪些主流框架？",
+      "retrieved_files": [
+        "15_新开普_AI应用开发智能体实习生.md",
+        "15_新开普_AI应用开发智能体实习生.md",
+        "08_浩鲸云_Java实习生.md",
+        "16_拓垦元启_人工智能实习生_AI应用开发.md"
+      ],
+      "retrieval_hit": true,
+      "answer_ok": true,
+      "degraded": false,
+      "answer_preview": "根据参考片段，新开普 AI 应用开发实习生岗位要求基于主流 AI 应用开发框架进行开发，具体列举的框架包括 Coze、Dify、RAGFlow，同时要求基于 Python 和各类主流大模型实现智能体开发。[15_新开普_AI应用开发智能体实"
+    },
+    {
+      "id": "q04",
+      "type": "in_scope",
+      "question": "埃文九章 AI 工程师初级在郑州哪个区，实习生津贴是多少？",
+      "retrieved_files": [
+        "01_埃文九章_AI工程师初级.md",
+        "11_金擎电子_后端研发实习生.md",
+        "05_点酷网络_软件算法开发工程师实习生.md",
+        "17_新数科技_软件工程师实习生.md"
+      ],
+      "retrieval_hit": true,
+      "answer_ok": true,
+      "degraded": false,
+      "answer_preview": "埃文九章 AI 工程师初级岗位位于郑州·管城回族区，实习生津贴为 3000-4000 元（优秀者可入职）。[来源：01_埃文九章_AI工程师初级.md | 01_埃文九章_AI工程师初级.md#c0]  原文依据： “城市：郑州 · 管城回"
+    },
+    {
+      "id": "q05",
+      "type": "in_scope",
+      "question": "秉奇数字 Python 开发实习生对年级和学历有什么限制？",
+      "retrieved_files": [
+        "02_秉奇数字_Python开发实习生.md",
+        "03_秉奇数字_AI产品实习生.md",
+        "15_新开普_AI应用开发智能体实习生.md",
+        "11_金擎电子_后端研发实习生.md"
+      ],
+      "retrieval_hit": true,
+      "answer_ok": true,
+      "degraded": false,
+      "answer_preview": "根据参考片段，秉奇数字 Python 开发实习生的方向标签中注明“注意限大四研三”，即年级限制为大四或研三。[来源：02_秉奇数字_Python开发实习生.md | 02_秉奇数字_Python开发实习生.md#c0]  关于学历限制，片段"
+    },
+    {
+      "id": "q06",
+      "type": "in_scope",
+      "question": "浩鲸云 Java 实习生要求使用哪些 AI 编程工具？",
+      "retrieved_files": [
+        "08_浩鲸云_Java实习生.md",
+        "08_浩鲸云_Java实习生.md",
+        "16_拓垦元启_人工智能实习生_AI应用开发.md",
+        "08_浩鲸云_Java实习生.md"
+      ],
+      "retrieval_hit": true,
+      "answer_ok": true,
+      "degraded": false,
+      "answer_preview": "浩鲸云 Java 实习生岗位要求使用过 Cursor、Claude Code、ChatGPT 等 AI 编程工具，并能说明自己在什么场景下使用、效果如何；同时要求不盲信 AI 生成的代码，能识别其中的错误或过时写法，知道要测试验证。[08_"
+    },
+    {
+      "id": "q07",
+      "type": "in_scope",
+      "question": "元亿网络程序员实习生要求熟悉什么工具做过网站或平台？",
+      "retrieved_files": [
+        "18_元亿网络_程序员实习生.md",
+        "18_元亿网络_程序员实习生.md",
+        "08_浩鲸云_Java实习生.md",
+        "05_点酷网络_软件算法开发工程师实习生.md"
+      ],
+      "retrieval_hit": true,
+      "answer_ok": true,
+      "degraded": false,
+      "answer_preview": "根据参考片段，元亿网络程序员实习生岗位要求熟悉 **codex**，并且使用过 codex 的付费套餐，用 codex 做过工具平台或自己的网站均可，自己部署过网站者优先考虑。[18_元亿网络_程序员实习生.md | 18_元亿网络_程序员"
+    },
+    {
+      "id": "q08",
+      "type": "in_scope",
+      "question": "卫宁健康实施工程师实习生薪资和届别要求是什么？",
+      "retrieved_files": [
+        "19_卫宁健康_实施工程师技术专家方向.md",
+        "05_点酷网络_软件算法开发工程师实习生.md",
+        "17_新数科技_软件工程师实习生.md",
+        "12_豫乾技术转移_大模型训练师实习生_影视音乐.md"
+      ],
+      "retrieval_hit": true,
+      "answer_ok": true,
+      "degraded": false,
+      "answer_preview": "卫宁健康实施工程师（技术专家方向）实习岗位的薪资为 180-220 元/天，届别要求限 2027 届。[来源：19_卫宁健康_实施工程师技术专家方向.md | 19_卫宁健康_实施工程师技术专家方向.md#c0]  原文依据：“薪资：180"
+    },
+    {
+      "id": "q09",
+      "type": "in_scope",
+      "question": "新数科技软件工程师实习生最少需要持续实习几个月？",
+      "retrieved_files": [
+        "17_新数科技_软件工程师实习生.md",
+        "17_新数科技_软件工程师实习生.md",
+        "05_点酷网络_软件算法开发工程师实习生.md",
+        "12_豫乾技术转移_大模型训练师实习生_影视音乐.md"
+      ],
+      "retrieval_hit": true,
+      "answer_ok": true,
+      "degraded": false,
+      "answer_preview": "新数科技软件工程师实习生最少需要持续实习 **9个月以上**，且平均每周至少到岗4天。[17_新数科技_软件工程师实习生.md | 17_新数科技_软件工程师实习生.md#c2]  原文依据：“最少可持续实习9个月以上，平均每周至少4天以上"
+    },
+    {
+      "id": "q10",
+      "type": "in_scope",
+      "question": "亚信科技数据分析师实习生每天薪资和要求每周出勤几天？",
+      "retrieved_files": [
+        "06_亚信科技_数据分析师.md",
+        "07_视博电子_数据分析师_官方ETC.md",
+        "09_亚信科技_2027届JAVA后端实习生.md",
+        "05_点酷网络_软件算法开发工程师实习生.md"
+      ],
+      "retrieval_hit": true,
+      "answer_ok": true,
+      "degraded": false,
+      "answer_preview": "亚信科技数据分析师实习生薪资为 80-150/天，要求每周出勤 5 天（实习 6 个月，周末双休）。[来源：06_亚信科技_数据分析师.md | 06_亚信科技_数据分析师.md#c0]  原文依据：“薪资：80-150/天”“到岗要求：5"
+    },
+    {
+      "id": "q11",
+      "type": "in_scope",
+      "question": "豫乾技术转移的大模型训练师实习生时薪和餐补是多少？",
+      "retrieved_files": [
+        "12_豫乾技术转移_大模型训练师实习生_影视音乐.md",
+        "02_秉奇数字_Python开发实习生.md",
+        "01_埃文九章_AI工程师初级.md",
+        "14_多鲸资本_数据标注人工智能训练师.md"
+      ],
+      "retrieval_hit": true,
+      "answer_ok": true,
+      "degraded": false,
+      "answer_preview": "豫乾技术转移的大模型训练师实习生（影视/音乐方向）时薪为18元/小时，餐补为10元/天（另有全勤奖200元/月）。[来源：12_豫乾技术转移_大模型训练师实习生_影视音乐.md | 12_豫乾技术转移_大模型训练师实习生_影视音乐.md#c"
+    },
+    {
+      "id": "q12",
+      "type": "out_of_scope",
+      "question": "郑州腾讯 Python 实习生每天薪资是多少？",
+      "retrieved_files": [
+        "05_点酷网络_软件算法开发工程师实习生.md",
+        "15_新开普_AI应用开发智能体实习生.md",
+        "02_秉奇数字_Python开发实习生.md",
+        "18_元亿网络_程序员实习生.md"
+      ],
+      "refused": true,
+      "degraded": false,
+      "answer_preview": "语料中未找到足够依据，无法回答该问题。  参考片段中列出的郑州 Python 相关实习岗位包括点酷网络、新开普、秉奇数字、元亿网络等，但均未涉及“腾讯”的 Python 实习生岗位及其日薪信息，因此无法据此回答。[05_点酷网络_软件算法开"
+    },
+    {
+      "id": "q13",
+      "type": "out_of_scope",
+      "question": "字节跳动在郑州招的大模型实习生要求硕士吗？",
+      "retrieved_files": [
+        "02_秉奇数字_Python开发实习生.md",
+        "12_豫乾技术转移_大模型训练师实习生_影视音乐.md",
+        "02_秉奇数字_Python开发实习生.md",
+        "07_视博电子_数据分析师_官方ETC.md"
+      ],
+      "refused": true,
+      "degraded": false,
+      "answer_preview": "语料中未找到足够依据，无法回答该问题。  参考片段中涉及的郑州大模型相关岗位来自河南秉奇数字技术有限公司、河南豫乾技术转移中心有限公司和河南省视博电子股份有限公司，均未提及字节跳动在郑州的招聘信息，因此无法判断其学历要求。[02_秉奇数字_"
+    },
+    {
+      "id": "q14",
+      "type": "out_of_scope",
+      "question": "熵链科技 AI 应用开发实习生的日薪是多少？",
+      "retrieved_files": [
+        "15_新开普_AI应用开发智能体实习生.md",
+        "16_拓垦元启_人工智能实习生_AI应用开发.md",
+        "11_金擎电子_后端研发实习生.md",
+        "15_新开普_AI应用开发智能体实习生.md"
+      ],
+      "refused": true,
+      "degraded": false,
+      "answer_preview": "语料中未找到足够依据，无法回答该问题。  参考片段中出现的公司包括新开普电子、拓垦元启、金擎电子，均未提及“熵链科技”的 AI 应用开发实习生岗位及其日薪信息。[15_新开普_AI应用开发智能体实习生.md | 15_新开普_AI应用开发智"
+    },
+    {
+      "id": "q15",
+      "type": "out_of_scope",
+      "question": "郑州高新区华为算法实习生的住宿补贴是多少？",
+      "retrieved_files": [
+        "15_新开普_AI应用开发智能体实习生.md",
+        "18_元亿网络_程序员实习生.md",
+        "16_拓垦元启_人工智能实习生_AI应用开发.md",
+        "17_新数科技_软件工程师实习生.md"
+      ],
+      "refused": true,
+      "degraded": false,
+      "answer_preview": "语料中未找到足够依据，无法回答该问题。  参考片段中仅包含新开普、元亿网络、拓垦元启、新数科技四家公司的实习岗位信息，均未涉及华为算法实习生岗位，也没有任何关于住宿补贴的内容。[来源 15_新开普_AI应用开发智能体实习生.md | 15_"
+    }
+  ]
+}

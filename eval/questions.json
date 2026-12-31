@@ -1,0 +1,107 @@
+[
+  {
+    "id": "q01",
+    "type": "in_scope",
+    "question": "哪些郑州实习岗明确提到 RAG 或向量数据库？",
+    "expected_files": ["15_新开普_AI应用开发智能体实习生.md", "01_埃文九章_AI工程师初级.md"],
+    "expected_keywords": ["新开普", "埃文九章"]
+  },
+  {
+    "id": "q02",
+    "type": "in_scope",
+    "question": "超聚变数据交付实习生的薪资是多少？",
+    "expected_files": ["20_超聚变_数据交付实习生.md"],
+    "expected_keywords": ["180-230"]
+  },
+  {
+    "id": "q03",
+    "type": "in_scope",
+    "question": "新开普 AI 应用开发实习生要求会哪些主流框架？",
+    "expected_files": ["15_新开普_AI应用开发智能体实习生.md"],
+    "expected_keywords": ["Coze", "Dify", "RAGFlow"]
+  },
+  {
+    "id": "q04",
+    "type": "in_scope",
+    "question": "埃文九章 AI 工程师初级在郑州哪个区，实习生津贴是多少？",
+    "expected_files": ["01_埃文九章_AI工程师初级.md"],
+    "expected_keywords": ["管城", "3000-4000"]
+  },
+  {
+    "id": "q05",
+    "type": "in_scope",
+    "question": "秉奇数字 Python 开发实习生对年级和学历有什么限制？",
+    "expected_files": ["02_秉奇数字_Python开发实习生.md"],
+    "expected_keywords": ["大四", "研三"]
+  },
+  {
+    "id": "q06",
+    "type": "in_scope",
+    "question": "浩鲸云 Java 实习生要求使用哪些 AI 编程工具？",
+    "expected_files": ["08_浩鲸云_Java实习生.md"],
+    "expected_keywords": ["Cursor", "Claude"]
+  },
+  {
+    "id": "q07",
+    "type": "in_scope",
+    "question": "元亿网络程序员实习生要求熟悉什么工具做过网站或平台？",
+    "expected_files": ["18_元亿网络_程序员实习生.md"],
+    "expected_keywords": ["codex"]
+  },
+  {
+    "id": "q08",
+    "type": "in_scope",
+    "question": "卫宁健康实施工程师实习生薪资和届别要求是什么？",
+    "expected_files": ["19_卫宁健康_实施工程师技术专家方向.md"],
+    "expected_keywords": ["180-220", "2027届"]
+  },
+  {
+    "id": "q09",
+    "type": "in_scope",
+    "question": "新数科技软件工程师实习生最少需要持续实习几个月？",
+    "expected_files": ["17_新数科技_软件工程师实习生.md"],
+    "expected_keywords": ["9个月"]
+  },
+  {
+    "id": "q10",
+    "type": "in_scope",
+    "question": "亚信科技数据分析师实习生每天薪资和要求每周出勤几天？",
+    "expected_files": ["06_亚信科技_数据分析师.md"],
+    "expected_keywords": ["80-150", "5天"]
+  },
+  {
+    "id": "q11",
+    "type": "in_scope",
+    "question": "豫乾技术转移的大模型训练师实习生时薪和餐补是多少？",
+    "expected_files": ["12_豫乾技术转移_大模型训练师实习生_影视音乐.md"],
+    "expected_keywords": ["18元", "10元"]
+  },
+  {
+    "id": "q12",
+    "type": "out_of_scope",
+    "question": "郑州腾讯 Python 实习生每天薪资是多少？",
+    "expected_files": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "q13",
+    "type": "out_of_scope",
+    "question": "字节跳动在郑州招的大模型实习生要求硕士吗？",
+    "expected_files": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "q14",
+    "type": "out_of_scope",
+    "question": "熵链科技 AI 应用开发实习生的日薪是多少？",
+    "expected_files": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "q15",
+    "type": "out_of_scope",
+    "question": "郑州高新区华为算法实习生的住宿补贴是多少？",
+    "expected_files": [],
+    "expected_keywords": []
+  }
+]
